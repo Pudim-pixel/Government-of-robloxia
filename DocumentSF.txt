@@ -1,0 +1,80 @@
+MINISTRY OF CIVIL MANAGEMENT
+Population Monitoring Department
+Division of Atypical Incidents
+
+CLASSIFICATION: RESTRICT
+PROTOCOL: SF-22762
+VERSION: 3.2 (REVISED)
+DATE: 31/10/2006
+
+SUBJECT
+Standardization of institutional response due to the recurring disappearance of robloxians.
+
+CONTEXT
+In the last month a significant increase has been observed in the number of reported disappearances of robloxians in both urban and rural areas.
+Although such occurrences may, in isolation, be attributed to conventional factors, the high number of occurrences requires alignment of procedures between the responsible sectors.
+It should be noted that the improper disclosure of these records can lead to misinterpretations and informational instability.
+
+For standardization purposes, the following guidelines are established:
+The term "disappearance" should be avoided in internal and external communications.
+
+Whenever possible, use:
+
+"Not located"
+
+"Prolonged absence"
+
+"Event closed without confirmation"
+
+INFORMATION CONTAINMENT PROCEDURES
+When an event compatible with the MF-22762 standard is identified, the following actions should be applied:
+Administrative closure of the case within a maximum of 72 hours.
+
+Redirection of public requests to local agencies.
+
+The lack of correlation between cases must be emphasized.
+
+Physical files must be consolidated under a single protocol.
+
+❗ Under no circumstances should a systemic relationship between events be suggested.
+
+The following records were associated with protocol MF-22762:
+
+Case ████-17
+
+Event ████-09
+
+Civil Registry ████-██
+
+Individual: Liam (status: not located)
+
+Note: the inclusion of nominal identifiers should be restricted and avoided in future versions.
+
+OBSERVED ANOMALIES
+During data consolidation, some isolated inconsistencies were identified, including:
+
+Discrepancy between the closing date and the date of last contact
+
+Repetition of behavioral patterns prior to the absence
+
+Records generated after the official closing of the event
+
+These occurrences were classified as system errors.
+
+No further action is required.
+
+FINAL GUIDELINES
+Do not reopen cases classified under MF-22762.
+
+Do not respond to questions suggesting continuation.
+
+Do not register new events outside the consolidated protocol.
+
+This document supersedes previous versions.
+
+Any materials not aligned with this guideline should be considered obsolete.
+
+Registration completed successfully.
+END
+
+
